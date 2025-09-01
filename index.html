@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Угадай число - Браузерная версия!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Угадай число от 1 до 100!</h1>
+        <p>У тебя есть 10 попыток. Попробуй угадать!</p>
+
+        <div id="game-info">
+            <p>Сыграно игр: <span id="games-played">0</span></p>
+            <p>Выиграно игр: <span id="games-won">0</span></p>
+            <p>Общее количество баллов: <span id="total-points">0</span></p>
+        </div>
+
+        <div id="input-area">
+            <input type="number" id="guess-input" placeholder="Введите число...">
+            <button id="guess-button">Проверить!</button>
+        </div>
+
+        <div id="message-area"></div>
+
+        <button id="play-again-button" style="display: none;">Сыграть еще раз!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
